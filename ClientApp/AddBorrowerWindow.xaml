@@ -1,0 +1,19 @@
+﻿<Window x:Class="ClientApp.AddBorrowerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="הוספת לווה" Height="330" Width="400"
+        FlowDirection="RightToLeft" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20">
+        <TextBlock Text="שם מלא" Margin="0,0,0,4"/>
+        <TextBox x:Name="FullNameBox" Margin="0,0,0,12"/>
+
+        <TextBlock Text="טלפון" Margin="0,0,0,4"/>
+        <TextBox x:Name="PhoneBox" Margin="0,0,0,12"/>
+
+        <TextBlock Text="עיר" Margin="0,0,0,4"/>
+        <TextBox x:Name="CityBox" Margin="0,0,0,20"/>
+
+        <Button Content="הוסף" Click="Add_Click" Padding="8" Margin="0,0,0,8"/>
+        <Button Content="הצג את כל הרשימה" Click="ShowList_Click" Padding="8"/>
+    </StackPanel>
+</Window>
